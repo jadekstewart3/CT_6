@@ -3,7 +3,7 @@ public class Student {
  private String name;
  private String address;
 
-  Student(String name, int rollno, String address){
+  public Student(String name, int rollno, String address){
     this.name = validateName(name);
     this.rollno = rollno;
     this.address = address;

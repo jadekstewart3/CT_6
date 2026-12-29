@@ -6,7 +6,7 @@ class SortApp{
 
     studentList.add(new Student("Hannah", 66, "300 Happy Pl."));
     studentList.add(new Student("Zac", 37, "675 Pod Race Ave"));
-    studentList.add(new Student("ben", 67, "123 Triad Way"));
+    studentList.add(new Student("ben",45, "123 Triad Way"));
     studentList.add(new Student("Josh", 45, "345 Mashle St."));
     studentList.add(new Student("Sean", 87, "586 Toe St."));
     studentList.add(new Student("JeneSsa", 98, "890 Consious Pl."));
@@ -31,7 +31,6 @@ class SortApp{
    
   }
   static void printList(ArrayList<Student> studentList){
-    // System.out.println("Student name | Roll Number | Address");
     for (Student student : studentList) {
       System.out.println(student.toString());
     }
