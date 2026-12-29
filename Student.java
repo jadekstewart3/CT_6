@@ -1,11 +1,11 @@
 class Student {
   int rollno;
   String name;
-  int age;
+  String address;
 
-  Student(int rollno, String name, int age){
-    this.rollno = rollno;
+  Student(String name, int rollno, String address){
     this.name = name;
-    this.age = age;
+    this.rollno = rollno;
+    this.address = address;
   }
 }
